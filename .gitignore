@@ -1,0 +1,12 @@
+# Godot
+.godot/
+*.translation
+/android/
+
+# Exported builds
+/build/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~

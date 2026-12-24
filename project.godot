@@ -1,0 +1,84 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="PLENTY"
+config/description="A cosy low-poly factory game about ending world hunger, one belt at a time."
+config/version="0.1.0"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+boot_splash/bg_color=Color(0.99, 0.87, 0.64, 1)
+boot_splash/show_image=false
+config/icon="res://assets/icon.png"
+
+[autoload]
+
+DB="*res://scripts/db.gd"
+Settings="*res://scripts/settings.gd"
+Sfx="*res://scripts/sfx.gd"
+G="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[layer_names]
+
+3d_physics/layer_1="world"
+3d_physics/layer_2="buildings"
+3d_physics/layer_3="player"
+3d_physics/layer_4="interact"
+3d_physics/layer_5="belts"
+3d_physics/layer_6="slabs"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+environment/ssao/quality=1
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/use_debanding=true
+limits/global_shader_variables/buffer_size=1048576
+environment/defaults/default_clear_color=Color(0.62, 0.82, 0.93, 1)
+
+[shader_globals]
+
+night={
+"type": "float",
+"value": 0.0
+}
+player_pos={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+wind_strength={
+"type": "float",
+"value": 1.0
+}
+sky_top={
+"type": "color",
+"value": Color(0.25, 0.55, 0.9, 1)
+}
+sky_horizon={
+"type": "color",
+"value": Color(0.75, 0.9, 0.95, 1)
+}
+sun_dir={
+"type": "vec3",
+"value": Vector3(0.4, 0.8, 0.3)
+}

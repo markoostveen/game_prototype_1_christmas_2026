@@ -25,7 +25,8 @@ The start scripts use the built game if it exists, otherwise they run the projec
 | Wheel, R | Turn 15° / 90° | C, middle mouse | Copy a machine |
 | Ctrl | Place without snapping | X | Dismantle, full refund |
 | PgUp / PgDn | Conveyor pole height | G | Efficiency goggles |
-| Tab | Tablet: world, production, map, help | V / F | Third person / head lamp |
+| Tab | Tablet: world, production, islands, map, help | V / F | Third person / head lamp |
+| T | Whistle for Gusty, the bird that flies you to other islands | | |
 
 ## How it works
 
@@ -35,6 +36,11 @@ The start scripts use the built game if it exists, otherwise they run the projec
 - **Upgrade** speed, precision, or buy a helper bot that works the gadget for you.
 - **Creatures** live all over the island. They hop on word buttons to talk (`ME PLAY YOU`); press a word to
   answer, or pet them. They grow fond of you, bring hearts, and `LOOK` leads you towards hidden treasure.
+- **Six inhabited islands**, one per region. They lie around yours in the same sea.
+  Press T, hop on the bird and pick one; look around with the mouse on the way, or press E to skip ahead. Villagers work, play, eat together,
+  dance by the fire and sleep, and your rockets land in their village. Pick which island gets the food on the tablet.
+  Fed islands build houses and send hearts; hungry ones mope. Machines can only be built at home, and keep running
+  while you travel.
 - The game saves every minute, when you feed a region, and when you quit from the pause menu.
 
 ## Development
